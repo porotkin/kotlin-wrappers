@@ -29,8 +29,7 @@ import seskar.js.JsAsync
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BingMapsImageryProvider.html">Online Documentation</a>
  */
 open external class BingMapsImageryProvider
-private constructor() :
-    ImageryProvider {
+private constructor() : ImageryProvider {
     /**
      * Gets the name of the BingMaps server url hosting the imagery.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BingMapsImageryProvider.html#url">Online Documentation</a>
